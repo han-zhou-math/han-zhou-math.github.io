@@ -11,7 +11,7 @@ permalink: /
 
 I am currently a Postdoctoral Fellow in Applied Mathematics and Computational Science (AMCS) and the Center for Mathematical Biology (CMB) at the University of Pennsylvania, where I work with Professor [Yoichiro Mori](https://www.sas.upenn.edu/~y1mori/). I completed my Ph.D. in Mathematics at Shanghai Jiao Tong University from 2020 to 2024 under the supervision of Professor [Wenjun Ying](https://math.sjtu.edu.cn/faculty/wying/), after receiving my undergraduate training in Mathematics and Applied Mathematics there from 2016 to 2020.
 
-My research focuses on partial differential equations arising in physical and biological systems, with particular emphasis on fluid–structure interactions involving deformable thin objects, such as membranes and filaments, in viscous fluids. I study these systems through a combination of mathematical analysis and numerical simulation, with particular interest in the well-posedness of the governing PDEs and in the stability, bifurcation, and long-time behavior of the resulting dynamics. I also develop and analyze accurate and efficient immersed-type methods (e.g., IBM, IIM, KFBIM) for PDEs on irregular and moving domains, with strong connections to potential theory and boundary integral equations. More recently, I have become interested in how geometric irregularities, such as open edges, corners, and triple junctions, influence both the mathematical structure of the governing equations and their numerical approximation.
+I study how membranes and filaments move in viscous fluids. My work on open membranes grew out of the question of how a ruptured red blood cell membrane curls and turns inside out during malaria parasite egress. I also study how water transport and actin dynamics work together to move a cell. These problems guide my work on Cartesian grid and boundary integral methods for moving interfaces, and on the regularity and long-time behavior of fluid–structure systems.
 
 [Read my research statement]({{ '/research/' | relative_url }})
 
@@ -123,8 +123,8 @@ My research focuses on partial differential equations arising in physical and bi
 - *Kanazawa University - Penn Soft Matter / Applied Math Workshop*, Philadelphia, March 23-25, 2026
 - *2025 SIAM Great Lakes Section Annual Meeting*, Illinois Institute of Technology, Chicago, September 2025
 - *Mathematical Modeling, Computational Methods, and Biological Fluid Dynamics: Research and Training*, Chicago, August 2025
-- *Numerical Analysis and PDE Seminar*, Newark, May 2025
-- *Fluid Mechanics and Waves Seminar*, Newark, November 2024
+- *Numerical Analysis and PDE Seminar*, University of Delaware, Newark, DE, May 2025
+- *Fluid Mechanics and Waves Seminar*, New Jersey Institute of Technology, Newark, NJ, November 2024
 - *NCTS Seminar on PDE and Machine Learning*, Online, October 2024
 - *The 10th International Congress on Industrial and Applied Mathematics*, Tokyo, August 2023
 - *SICIAM Workshop on Recent Advances in Fast Algorithms*, Shenzhen, August 2023

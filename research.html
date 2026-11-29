@@ -21,15 +21,21 @@ description: Han Zhou's research statement on modeling, numerical methods, and a
     <h2 id="research-directions">Research directions</h2>
     <div class="research-direction">
       <h3>Membrane biophysics in parasitology</h3>
-      <p>I model how a ruptured host-cell membrane changes shape. I use open-membrane models in Stokes flow to study how membrane elasticity, line tension, and fluid dissipation affect this motion.</p>
+      <p>What makes a ruptured red blood cell membrane curl and turn inside out as malaria parasites leave the cell? I derived a model for an open membrane in Stokes flow and developed a solver that resolves the flow near the free edge. In simulations with Yi-Wei Chang and Yoichiro Mori, we found that line tension and Gaussian rigidity help determine whether a pore closes or widens.</p>
     </div>
     <div class="research-direction">
       <h3>Multiphysics modeling and computation of cell motility</h3>
-      <p>My collaborators and I use Cartesian-grid methods on moving domains to study how osmotic flow and actin dynamics interact during cell migration.</p>
+      <p>With collaborators, I developed Cartesian grid methods to follow water, solutes, and actin in a migrating cell. Our simulations show that pump-driven flow carries actin monomers toward the rear, changing where the actin network grows and how much force it generates.</p>
     </div>
     <div class="research-direction">
       <h3>Mathematical theory of fluid–structure interaction</h3>
-      <p>I study well-posedness, regularity near free edges, and long-time dynamics for deformable interfaces, including inextensible filaments in Stokes flow.</p>
+      <div>
+        <p>For an inextensible filament with two free ends in planar Stokes flow, I proved local well-posedness and identified how the curvature behaves near the ends. If the initial bending energy is sufficiently small, the filament straightens exponentially. In joint work on the three-dimensional Peskin problem, we proved that a small perturbation of a sphere relaxes to a sphere at critical regularity.</p>
+        <figure class="research-figure filament-figure">
+          <img src="{{ '/assets/images/open-filament.webp' | relative_url }}" width="900" height="686" loading="lazy" alt="A bent filament with two free ends. Streamlines pass through a region of low pressure inside the central bend, where the filament tension is most negative.">
+          <figcaption>Open filament in planar Stokes flow. Arrows show the fluid velocity. Blue and orange mark pressure below and above the far-field value, respectively. Filament tension ranges from purple (most negative) to gold (near zero).</figcaption>
+        </figure>
+      </div>
     </div>
     <a class="research-publications" href="{{ '/#publications' | relative_url }}">View publications and preprints</a>
   </section>

@@ -210,6 +210,15 @@ img {
   line-height: 1.4;
 }
 
+.filament-figure {
+  max-width: 29rem;
+  margin-top: 1rem;
+}
+
+.filament-figure img {
+  height: auto;
+}
+
 .research-publications {
   display: inline-block;
   margin-top: 0.6rem;
