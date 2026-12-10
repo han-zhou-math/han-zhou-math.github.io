@@ -25,41 +25,45 @@ I study how membranes and filaments move in viscous fluids. My work on open memb
 
 ### Preprints
 
-1. H. Zhou, Y.-W. Chang, Y. Mori,
+1. H. Zhou,
+   *On the convergence of interface-augmented finite difference methods for elliptic interface problems*,
+   arXiv:2612.13951. [arXiv](https://arxiv.org/abs/2612.13951)
+
+2. H. Zhou, Y.-W. Chang, Y. Mori,
    *Free-edge mechanics and hydrodynamic coupling shape membrane remodeling after pore opening*,
    bioRxiv:2026.11.20.768126. [bioRxiv](https://doi.org/10.64898/2026.11.20.768126)
 
-2. H. Zhou,
+3. H. Zhou,
    *High-Order Regularization for Singular and Nearly Singular Laplace and Stokes Layer Potentials in Two Dimensions*,
    arXiv:2611.21991. [arXiv](https://arxiv.org/abs/2611.21991)
 
-3. H. Zhou,
+4. H. Zhou,
    *Open Inextensible Filaments in Planar Stokes Flow: Well-Posedness, Endpoint Asymptotics, and Straightening*,
    arXiv:2609.10480. [arXiv](https://arxiv.org/abs/2609.10480)
 
-4. H. Zhou, Y. Mori, L. Yao,
+5. H. Zhou, Y. Mori, L. Yao,
    *A Cartesian grid method for advection-diffusion equations with Robin boundary conditions on moving domains*,
    arXiv:2607.26341. [arXiv](https://doi.org/10.48550/arXiv.2607.26341)
 
-5. E. García-Juárez, S. V. Haziot, P.-C. Kuo, Y. Mori, H. Zhou<sup>†</sup>,
+6. E. García-Juárez, S. V. Haziot, P.-C. Kuo, Y. Mori, H. Zhou<sup>†</sup>,
    *On the global asymptotic stability for the 3D Peskin Problem at critical regularity*,
    arXiv:2607.11731. [arXiv](https://doi.org/10.48550/arXiv.2607.11731)
 
-6. S. Kawakami, H. Zhou, P.-C. Kuo, Y. Mori, Y.-N. Young,
+7. S. Kawakami, H. Zhou, P.-C. Kuo, Y. Mori, Y.-N. Young,
    *Stability and equilibria of a compressible elastic membrane in Stokes flow*,
    arXiv:2607.03357. [arXiv](https://doi.org/10.48550/arXiv.2607.03357)
 
-7. S. Ling, W. Ying, H. Zhou<sup>&#42;</sup>,
+8. S. Ling, W. Ying, H. Zhou<sup>&#42;</sup>,
    *Principal-part decomposition for neural operator learning of Dirichlet-to-Neumann maps*,
    arXiv:2606.25952. [arXiv](https://doi.org/10.48550/arXiv.2606.25952)
 
-8. H. Zhou, S. Li, W. Ying,
+9. H. Zhou, S. Li, W. Ying,
    *A Cartesian grid-based boundary integral method for moving interface problems*,
    arXiv:2309.01068. [arXiv](https://doi.org/10.48550/arXiv.2309.01068)
 
-9. H. Zhou, M. Huang, W. Ying,
-   *ADI schemes for the heat equation on arbitrary 3D domains and their applications*,
-   arXiv:2309.00979. [arXiv](https://doi.org/10.48550/arXiv.2309.00979)
+10. H. Zhou, M. Huang, W. Ying,
+    *ADI schemes for the heat equation on arbitrary 3D domains and their applications*,
+    arXiv:2309.00979. [arXiv](https://doi.org/10.48550/arXiv.2309.00979)
 
 ### Published and accepted papers
 
