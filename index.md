@@ -38,11 +38,11 @@ I study how membranes and filaments move in viscous fluids. My work on open memb
    arXiv:2611.21991. [arXiv](https://arxiv.org/abs/2611.21991)
 
 4. H. Zhou,
-   *Open Inextensible Filaments in Planar Stokes Flow: Well-Posedness, Endpoint Asymptotics, and Straightening*,
+   *Open inextensible filaments in planar Stokes flow: well-posedness, endpoint asymptotics, and straightening*,
    arXiv:2609.10480. [arXiv](https://arxiv.org/abs/2609.10480)
 
 5. E. García-Juárez, S. V. Haziot, P.-C. Kuo, Y. Mori, H. Zhou<sup>†</sup>,
-   *On the global asymptotic stability for the 3D Peskin Problem at critical regularity*,
+   *On the global asymptotic stability for the 3D Peskin problem at critical regularity*,
    arXiv:2607.11731. [arXiv](https://doi.org/10.48550/arXiv.2607.11731)
 
 6. S. Kawakami, H. Zhou, P.-C. Kuo, Y. Mori, Y.-N. Young,
@@ -66,7 +66,7 @@ I study how membranes and filaments move in viscous fluids. My work on open memb
 1. H. Zhou, Y. Mori, L. Yao,
    *A Cartesian grid method for advection-diffusion equations with Robin boundary conditions on moving domains*,
    *ESAIM: Mathematical Modelling and Numerical Analysis*, accepted.
-   [arXiv](https://doi.org/10.48550/arXiv.2607.26341)
+   [arXiv](https://arxiv.org/abs/2607.26341)
 
 2. H. Zhou, L. Yao, Y. Mori, Y. Li,
    *A conservative moving-boundary multiphysics framework reveals nonlinear coupling between osmotic flow and actin-driven cell migration*,
